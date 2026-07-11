@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>HIMTIKA - Himpunan Mahasiswa Informatika Unsika</title>
+
+    <meta name="description" content="Rangkaian acara yang diselenggarakan untuk memperingati hari lahirnya HIMTIKA" />
+    <meta name="keywords" content="HIMTIKA, Dies Natalis VIII, Himpunan Mahasiswa Informatika, UNSIKA, Informatika" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'himtika-dark': '#162E2B',
+                        'himtika-black': '#0B1615',
+                    },
+                    fontFamily: {
+                        figtree: ['Figtree', 'sans-serif'],
+                        montserrat: ['Montserrat', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        marquee: 'marquee 20s linear infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow-custom {
+                text-shadow: 2px 2px 2px #000040;
+            }
+        }
+        @import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="assets/img/logo/Himtika.png" type="image/x-icon">
+    <link rel="icon" href="assets/img/logo/Himtika.png" type="image/x-icon">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+</head>
+
+<body class="m-0 p-0 overflow-x-hidden font-sans text-base leading-relaxed bg-[#162E2B]">
+    <div class="relative mx-auto w-full min-w-[300px] z-[9] overflow-hidden">
+        <header class="absolute bg-transparent shadow-none top-0 block w-full z-[99999] transition-all duration-500 ease-in-out" id="main-header">
+            <div class="relative transition-opacity duration-300 ease-in-out">
+                <div class="relative">
+                    <div class="fixed w-[115%] h-[45px] top-0 left-0 bg-gradient-to-r from-black from-0% via-[#94812d] via-[30%] to-[#c5ad43] to-100% z-50">
+                        <div class="max-w-full px-[30px] mx-0 h-full relative flex">
+                            <div class="absolute left-0 top-0 w-[310.5px] h-[45px] z-[2] flex items-center justify-center gap-[15px]">
+                                <span class="relative z-[2] text-white text-[17px] font-medium leading-[20px] font-montserrat">KABINET SELARAS</span>
+                                <img class="absolute w-full h-full top-0 -left-[13px] z-[1]" src="assets/img/icon/main-rectangle.svg" alt="Rectangle">
+                                <img class="absolute w-full h-full top-0 left-[5px] z-0" src="assets/img/icon/shadow-rectangle.svg" alt="Shadow Rectangle">
+                                <img class="relative z-[2] w-[45px] h-[45px] mr-[50px] mt-[10px]" src="assets/img/logo/selaras.webp" alt="Selaras">
+                            </div>
+                            <div class="w-full overflow-hidden whitespace-nowrap box-border relative z-[1]">
+                                <span class="inline-block pl-[100%] animate-marquee text-white leading-[45px] text-[16px] font-figtree text-shadow-custom hover:[animation-play-state:paused]">
+                                    Nantikan berbagai <a href="https://www.instagram.com/himtika_unsika/" target="_blank" class="text-white underline font-bold">Events</a> seru HIMTIKA dengan selalu mengikuti akun media sosial dan website kami!
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative top-0 h-[87px] left-0 right-0 transition-all duration-300 ease-in-out mt-[45px]">
+                <div class="max-w-[1200px] px-[15px] mx-auto h-full">
+                    <div class="flex items-center justify-start gap-[15px] sticky float-right w-full z-[1]">
+                        <div class="absolute left-1/2 z-[2] -translate-x-1/2 mt-[5px]">
+                            <a href="index.html" class="relative inline-block w-[190px]">
+                                <img src="assets/img/logo/himtika-header.svg" alt="Logo Himtika" title="HIMTIKA">
+                            </a>
+                        </div>
+                        <div class="mobile-nav-toggler relative float-right text-[40px] leading-[50px] cursor-pointer text-white hidden"><span class="icon fas fa-bars"></span></div>
+                        <nav class="relative float-left w-[90%] py-[7px] mx-auto md:flex justify-between items-center hidden">
+                            <div class="block w-full" id="navbarSupportedContent">
+                                <ul class="relative float-left flex m-[-3px]">
+                                    <li class="relative group z-[2] py-[25px] mr-[85px] transition-all duration-300">
+                                        <a href="#" class="font-montserrat relative block text-center text-[16px] leading-[28px] font-normal text-white z-[1] transition-all duration-300 group-hover:text-white">Tentang Kami<i class="fas fa-chevron-down text-[10px] ml-[6px] opacity-50 transition-transform duration-300 group-hover:rotate-180 group-hover:opacity-100"></i></a>
+                                        <ul class="absolute left-0 top-[100%] w-[230px] z-[100] opacity-0 invisible overflow-hidden translate-y-[30px] transition-all duration-400 bg-white border-y-2 border-[#00978d] shadow-[2px_2px_5px_1px_rgba(0,0,0,0.05),-2px_0px_5px_1px_rgba(0,0,0,0.05)] rounded-[8px] group-hover:opacity-100 group-hover:visible group-hover:translate-y-0">
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/sejarah-himtika/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Sejarah</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/logo-himtika/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Logo</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/visi-misi/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Visi Misi</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/struktur-organisasi/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Struktur Organisasi</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/grand-design-himtika" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Grand Design HIMTIKA</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/galeri-himtika/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Galeri HIMTIKA</a>
+                                            </li>
+                                            <li class="relative w-full hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/kontak-kami/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Kontak Kami</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="relative group z-[2] py-[25px] mr-[85px] transition-all duration-300">
+                                        <a href="#" class="font-montserrat relative block text-center text-[16px] leading-[28px] font-normal text-white z-[1] transition-all duration-300 group-hover:text-white">Agenda<i class="fas fa-chevron-down text-[10px] ml-[6px] opacity-50 transition-transform duration-300 group-hover:rotate-180 group-hover:opacity-100"></i></a>
+                                        <ul class="absolute left-0 top-[100%] w-[230px] z-[100] opacity-0 invisible overflow-hidden translate-y-[30px] transition-all duration-400 bg-white border-y-2 border-[#00978d] shadow-[2px_2px_5px_1px_rgba(0,0,0,0.05),-2px_0px_5px_1px_rgba(0,0,0,0.05)] rounded-[8px] group-hover:opacity-100 group-hover:visible group-hover:translate-y-0">
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/himtika-awards/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Himtika Awards</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://www.instagram.com/himtika_unsika/" target="_blank" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Berita</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/hikode/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Artikel HIMTIKA</a>
+                                            </li>
+                                            <li class="relative w-full hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://www.instagram.com/cnc_himtika/" target="_blank" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Info Lomba</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+
+                                <ul class="relative float-right flex m-[-3px]">
+                                    <li class="relative group z-[2] py-[25px] mr-[85px] transition-all duration-300">
+                                        <a href="#" class="font-montserrat relative block text-center text-[16px] leading-[28px] font-normal text-white z-[1] transition-all duration-300 group-hover:text-white">Events<i class="fas fa-chevron-down text-[10px] ml-[6px] opacity-50 transition-transform duration-300 group-hover:rotate-180 group-hover:opacity-100"></i></a>
+                                        <ul class="absolute left-auto right-0 top-[100%] w-[230px] z-[100] opacity-0 invisible overflow-hidden translate-y-[30px] transition-all duration-400 bg-white border-y-2 border-[#00978d] shadow-[2px_2px_5px_1px_rgba(0,0,0,0.05),-2px_0px_5px_1px_rgba(0,0,0,0.05)] rounded-[8px] group-hover:opacity-100 group-hover:visible group-hover:translate-y-0">
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/open-project/" target="_blank" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Create and Compete</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/hi-link/" target="_blank" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Hi-Link: HE</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/hi-link/" target="_blank" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Hi-Link: HGTC</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/studyclub/" target="_blank" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Study Club</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/pekan-it/" target="_blank" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Pekan IT: NIC</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/pekan-it/detail-semantik/" target="_blank" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Pekan IT: Semantik IC</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/lkmmpd/" target="_blank" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">LKMM-PD</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/diesnatalis/" target="_blank" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Diesnatalis</a>
+                                            </li>
+                                            <li class="relative w-full hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/it-bootcamp/" target="_blank" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">IT Bootcamp</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="relative group z-[2] py-[25px] mr-[0px] transition-all duration-300">
+                                        <a href="#" class="font-montserrat relative block text-center text-[16px] leading-[28px] font-normal text-white z-[1] transition-all duration-300 group-hover:text-white">Aplikasi Publik<i class="fas fa-chevron-down text-[10px] ml-[6px] opacity-50 transition-transform duration-300 group-hover:rotate-180 group-hover:opacity-100"></i></a>
+                                        <ul class="absolute left-auto right-0 top-[100%] w-[230px] z-[100] opacity-0 invisible overflow-hidden translate-y-[30px] transition-all duration-400 bg-white border-y-2 border-[#00978d] shadow-[2px_2px_5px_1px_rgba(0,0,0,0.05),-2px_0px_5px_1px_rgba(0,0,0,0.05)] rounded-[8px] group-hover:opacity-100 group-hover:visible group-hover:translate-y-0">
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtalks.vercel.app/himtalks" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Himtalks</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/kalender/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Kalender</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/media-partner/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Media Partner</a>
+                                            </li>
+                                            <li class="relative w-full border-b border-black/10 hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/corporation/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Corporation</a>
+                                            </li>
+                                            <li class="relative w-full hover:bg-[#104642] group/item overflow-hidden">
+                                                <div class="absolute left-0 top-0 w-0 h-full bg-[#104642] transition-all duration-500 group-hover/item:w-full z-0"></div>
+                                                <a href="https://himtika.cs.unsika.ac.id/dosen/" class="relative z-10 block px-[20px] py-[12px] leading-[24px] font-medium text-[15px] font-figtree capitalize text-[#252525] text-left transition-all duration-500 group-hover/item:text-white">Profil Tenaga Pendidik</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="py-[400px] px-[20px] bg-[#162E2B] text-center mt-[132px]">
+            <h2 class="text-4xl mb-[20px] text-white">Izin Tampil Kink</h2>
+            <p class="text-xl text-white">Ganti Content ini kalo mau diubah.</p>
+        </div>
+        <div class="py-[400px] px-[20px] bg-[#162E2B] text-center">
+            <h2 class="text-4xl mb-[20px] text-white">Izin Tampil Kink</h2>
+            <p class="text-xl text-white">Ganti Content ini kalo mau diubah.</p>
+        </div>
+        <footer class="bg-gradient-to-b from-[#0B1615] via-[#162E2B] to-[#162E2B] pt-9 pb-8 px-10 sm:px-16 lg:px-20 xl:px-22 text-white transition-all duration-500 ease-in-out">
+            <div class="max-w-[1440px] mx-auto">
+                <div class="flex flex-col lg:flex-row mt-4 lg:justify-between">
+                    
+                    <div class="w-full lg:w-1/3 mb-8 mt-5 lg:mt-0 flex flex-col items-center lg:items-start gap-5">
+                        <div class="flex flex-col items-center lg:items-start gap-4 font-inter">
+                            <img src="assets/img/logo/himtika-header.svg" alt="Logo Himtika" class="w-60 sm:w-[260px] select-none" />
+                            <p class="text-center lg:text-left text-sm font-light leading-5 max-w-[280px]">Jl. HS.Ronggo Waluyo, Puseurjaya, Telukjambe Timur, Karawang</p>
+                        </div>
+                        <div class="flex justify-between items-center w-full max-w-[260px] mb-5">
+                            <a href="https://www.instagram.com/himtalks_?igsh=MW5tYm1iNG9udDB3dA==" target="_blank" class="w-10 h-10 rounded-full border border-white flex justify-center items-center text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-[#2a5550] hover:border-transparent">
+                                <svg width="22" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z" /></svg>
+                            </a>
+                            <a href="https://www.linkedin.com/company/himtika/" target="_blank" class="w-10 h-10 rounded-full border border-white flex justify-center items-center text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-[#2a5550] hover:border-transparent">
+                                <svg width="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M22.2235 0H1.772C0.792 0 0 0.7735 0 1.73V22.265C0 23.222 0.792 24 1.772 24H22.2235C23.2035 24 24 23.222 24 22.27V1.73C24 0.773 23.203 0 22.2235 0ZM7.12 20.4515H3.558V8.9955H7.1205L7.12 20.4515ZM5.339 7.435C5.06781 7.43546 4.79918 7.38246 4.54849 7.27903C4.29779 7.17559 4.06995 7.02376 3.87798 6.83221C3.686 6.64065 3.53367 6.41314 3.4297 6.16267C3.32572 5.9122 3.27213 5.64369 3.272 5.3725C3.27213 5.10131 3.32572 4.8328 3.4297 4.58233C3.53367 4.33186 3.686 4.10435 3.87798 3.91279C4.06995 3.72124 4.29779 3.56941 4.54849 3.46597C4.79918 3.36254 5.06781 3.30954 5.339 3.31C5.88601 3.31 6.41061 3.5273 6.79741 3.91409C7.1842 4.30089 7.4015 4.82549 7.4015 5.3725C7.4015 5.91951 7.1842 6.44411 6.79741 6.83091C6.41061 7.2177 5.88601 7.435 5.339 7.435ZM20.4515 20.452H16.894V14.883C16.894 13.5565 16.8705 11.8455 15.042 11.8455C13.1905 11.8455 12.9095 13.2935 12.9095 14.789V20.4515H9.356V8.9955H12.769V10.5605H12.8155C13.289 9.6605 14.4515 8.7095 16.181 8.7095C19.786 8.7095 20.4515 11.0815 20.4515 14.1655V20.452Z" /></svg>
+                            </a>
+                            <a href="https://www.youtube.com/@himtikaofficial4428" target="_blank" class="w-10 h-10 rounded-full border border-white flex justify-center items-center text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-[#2a5550] hover:border-transparent">
+                                <svg width="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" /></svg>
+                            </a>
+                            <a href="https://www.tiktok.com/@himtika_unsika" target="_blank" class="w-10 h-10 rounded-full border border-white flex justify-center items-center text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-[#2a5550] hover:border-transparent">
+                                <svg width="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" /></svg>
+                            </a>
+                            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=himtika@unsika.ac.id" target="_blank" class="w-10 h-10 rounded-full border border-white flex justify-center items-center text-white transition-all duration-300 ease-in-out hover:bg-white hover:text-[#2a5550] hover:border-transparent">
+                                <svg width="24" viewBox="0 0 28 28" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M4.66626 5.1665H23.3333C24.3403 5.1665 25.1661 5.99247 25.1663 6.99951V20.9995C25.1663 22.0067 24.3404 22.8335 23.3333 22.8335H4.66626C3.65922 22.8333 2.83325 22.0066 2.83325 20.9995V6.99951C2.83342 6.05552 3.55932 5.27085 4.47974 5.17627L4.66626 5.1665ZM23.0686 8.90869L13.9993 14.5767L4.93188 8.90869L4.16626 8.43115V21.4995H23.8333V8.43115L23.0686 8.90869ZM4.40161 7.42432L13.7346 13.2573L14.0002 13.4224L14.2649 13.2573L23.5979 7.42432L25.0764 6.49951H2.9231L4.40161 7.42432Z" fill="currentColor" stroke="currentColor"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="w-full lg:w-2/3">
+                        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8">
+                            <div class="flex justify-center">
+                                <div>
+                                    <h3 class="font-montserrat text-sm sm:text-base md:text-lg font-medium md:font-semibold mb-2.5 md:mb-5">Tentang Kami</h3>
+                                    <ul class="list-none p-0 font-inter">
+                                        <li><a href="https://himtika.cs.unsika.ac.id/struktur-organisasi" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Struktur Organisasi</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/sejarah-himtika" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Sejarah</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/logo-himtika" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Logo</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/galeri-himtika" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Galeri</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/grand-design-himtika" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Grand Design</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/visi-misi" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Visi Misi</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/kontak-kami" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Kontak Kami</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="flex justify-start ml-5 sm:justify-start lg:justify-center">
+                                <div>
+                                    <h3 class="font-montserrat text-sm sm:text-base md:text-lg font-medium md:font-semibold mb-2.5 md:mb-5">Media</h3>
+                                    <ul class="list-none p-0 font-inter">
+                                        <li><a href="https://www.instagram.com/himtika_unsika/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Berita</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/hikode/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Artikel HIMTIKA</a></li>
+                                        <li><a href="https://www.instagram.com/cnc_himtika/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Info Lomba</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="flex sm:justify-end md:justify-end lg:justify-center">
+                                <div>
+                                    <h3 class="font-montserrat text-sm sm:text-base md:text-lg font-medium md:font-semibold mb-2.5 md:mb-5">Event</h3>
+                                    <ul class="list-none p-0 font-inter">
+                                        <li><a href="https://himtika.cs.unsika.ac.id/open-project/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Create and Compete</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/himtika-exchange/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Himtika Exchange</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/hgtc/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">HGTC</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/studyclub/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Study Club</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/pekan-it/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Pekan IT: NIC</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/pekan-it/detail-semantik/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Pekan IT: Semantik IC</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/lkmmpd/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">LKMM-PD</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/diesnatalis/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Diesnatalis</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/it-bootcamp/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">IT Bootcamp</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="flex justify-start ml-5 sm:justify-start lg:justify-end">
+                                <div>
+                                    <h3 class="font-montserrat text-sm sm:text-base md:text-lg font-medium md:font-semibold mb-2.5 md:mb-5">Aplikasi Publik</h3>
+                                    <ul class="list-none p-0 font-inter">
+                                        <li><a href="https://himtalks.vercel.app/himtalks" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Himtalks</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/himtika-awards/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Himtika Award</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/media-partner/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Media Partner</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/corporation/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Corporation</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/kalender/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Kalender</a></li>
+                                        <li><a href="https://himtika.cs.unsika.ac.id/dosen/" target="_blank" class="inline-block text-white no-underline text-xs sm:text-sm font-light mb-0.5 md:mb-2.5 transition-all duration-500 ease-in-out origin-left hover:scale-125 hover:text-[#c5ad43]">Profil Tenaga Pendidik</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-5 mt-8 pt-6 lg:pt-8 border-t border-slate-400 text-center">
+                    <p class="font-montserrat text-xs sm:text-sm font-normal sm:font-medium">Licensed, Registered, and Authorized by</p>
+                    <div class="font-montserrat flex justify-center items-center gap-2 font-semibold">
+                        <img src="assets/img/logo/HIMTIKA.webp" alt="HIMTIKA" class="w-10 h-10" />
+                        <span>HIMTIKA 2026</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
